@@ -1,9 +1,9 @@
 plugins:
-  # - rubocop-performance
-  # - rubocop-rails
-  # - rubocop-rspec
-  # - rubocop-rspec_rails
-  # - rubocop-factory_bot
+  - rubocop-performance
+  - rubocop-rails
+  - rubocop-rspec
+  - rubocop-rspec_rails
+  - rubocop-factory_bot
 
 AllCops:
   NewCops: enable
